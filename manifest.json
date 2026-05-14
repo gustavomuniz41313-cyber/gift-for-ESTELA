@@ -1,0 +1,24 @@
+{
+  "name": "Para Minha Princesa 💖",
+  "short_name": "MinhaPrincesa",
+  "description": "Site romântico com timer, música, fotos e bolo mágico para minha princesa",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f0f",
+  "theme_color": "#ff1493",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxjaXJjbGUgY3g9Ijk2IiBjeT0iOTYiIHI9Ijk2IiBmaWxsPSIjRkYxNDkzIi8+CjxjaXJjbGUgY3g9Ijk2IiBjeT0iOTYiIHI9Ijc4IiBmaWxsPSIjRkY0RDREIi8+CjxwYXRoIGQ9Ik0xMjAgNzBDMTIwIDc5LjY0Njg5IDEyMC44MSA4NS4yOTQxNSAxMjMuMzE1IDkwLjE3NTdDMTI2LjE5IDk0LjYzMjkgMTMxLjE1MiA5Ny45OTcxIDEzNy44MDQgOTcuOTk3MUMxNDQuNDU1IDk3Ljk5NzEgMTQ5LjQxNyA5NC42MzI5IDE1Mi4zMTUgOTAuMTc1N0MxNTUuODE5IDg1LjI5NDE1IDE1NiA3OS42NDY4IDE1NiA3MENxIDUwIDUwIDUwIDUwWiIgZmlsbD0iI0ZGRkZGRiIvPgo8L3N2Zz4K",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTUxMiIgaGVpZ2h0PSIxNTEyIiB2aWV3Qm94PSIwIDAgMTUxMiAxNTEyIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8Y2lyY2xlIGN4PSI3NTYiIGN5PSI3NTYiIHI9Ijc1NiIgZmlsbD0iI0ZGMTQ5MyIvPgo8L3N2Zz4K",
+      "sizes": "1512x1512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
